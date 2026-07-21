@@ -82,7 +82,7 @@ ul.header__links--left a {
   padding: 5px;
 }
 
-ul.header_links--right {
+ul.header__links--right {
   display: flex;
   align-items: center;
 }
