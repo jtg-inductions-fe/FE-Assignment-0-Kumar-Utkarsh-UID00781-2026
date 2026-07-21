@@ -68,26 +68,26 @@ nav.header__nav {
   align-items: center;
 }
 
-ul.header__links {
+.header__links {
   display: flex;
   align-items: center;
 }
 
-ul.header__links--left {
+.header__links--left {
   margin-left: 15px;
   gap: 10px;
 }
 
-ul.header__links--left a {
+.header__links--left a {
   padding: 5px;
 }
 
-ul.header__links--right {
+.header__links--right {
   display: flex;
   align-items: center;
 }
 
-ul.header__links--right button {
+.header__links--right button {
   padding: 8px;
   background-color: transparent;
   height: 40px;
@@ -97,7 +97,7 @@ ul.header__links--right button {
   margin: 4px;
 }
 
-ul.header__links--right button:hover {
+.header__links--right button:hover {
   background-color: rgba(60, 64, 67, 0.08);
 }
 
@@ -108,7 +108,7 @@ ul.header__links--right button:hover {
   margin-right: 11px;
 }
 
-ul.header__links--right button.header__button--primary {
+.header__links--right button.header__button--primary {
   padding: 4px;
 }
 
